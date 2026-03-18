@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:udayraj_app/screens/home_screen.dart';
+import 'package:udayraj_app/views/screens/home_screen.dart';
 
 /// SalonMate — Figma OTP / Verify Your Identity.
 class OtpVerificationScreen extends StatefulWidget {

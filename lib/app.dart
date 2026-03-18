@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:udayraj_app/screens/splash_screen.dart';
-import 'package:udayraj_app/theme/app_theme.dart';
+import 'package:udayraj_app/views/screens/splash_screen.dart';
+import 'package:udayraj_app/views/theme/app_theme.dart';
 
 class UdayrajApp extends StatelessWidget {
   const UdayrajApp({super.key});

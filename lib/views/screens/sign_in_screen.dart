@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:udayraj_app/screens/otp_verification_screen.dart';
+import 'package:udayraj_app/views/screens/otp_verification_screen.dart';
 
 /// SalonMate — Figma sign-in (bg image, gradient, phone + Continue).
 class SignInScreen extends StatefulWidget {

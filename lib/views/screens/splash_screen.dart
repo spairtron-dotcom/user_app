@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:udayraj_app/screens/sign_in_screen.dart';
+import 'package:udayraj_app/views/screens/sign_in_screen.dart';
 
 /// SalonMate — Figma splash (blue bg, white scissors + wordmark).
 class SplashScreen extends StatefulWidget {
